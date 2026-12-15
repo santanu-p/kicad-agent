@@ -1,0 +1,16 @@
+name: Feature request
+description: A tool, skill, or workflow improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / use case
+      description: What are you designing, and where does the agent get stuck?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed tool / change
+      description: Name, arguments, return shape — and how it should fail closed when it cannot verify.

@@ -1,0 +1,67 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run test suite (no KiCad required)
+        run: PYTHONPATH=src python -m unittest discover -s tests -v
+      - name: Verify tool registry loads
+        run: PYTHONPATH=src python -m kicad_agent_mcp list-tools > /dev/null
+      - name: Verify package installs
+        run: pip install . && kicad-agent-mcp list-tools > /dev/null
+
+  docs-and-packaging:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: docs/TOOLS.md is in sync with the registry
+        run: |
+          python3 scripts/gen_tools_doc.py
+          git diff --exit-code docs/TOOLS.md
+      - name: Manifests parse and versions agree
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re
+          versions = {}
+          for f in ["plugin.json", ".claude-plugin/plugin.json",
+                    ".codex-plugin/plugin.json", "package.json"]:
+              versions[f] = json.loads(pathlib.Path(f).read_text())["version"]
+          versions["kicad_plugin/metadata.json"] = json.loads(
+              pathlib.Path("kicad_plugin/metadata.json").read_text())["versions"][0]["version"]
+          tools = pathlib.Path("src/kicad_agent_mcp/tools.py").read_text()
+          versions["tools.py"] = re.search(r'VERSION = "([^"]+)"', tools).group(1)
+          assert len(set(versions.values())) == 1, versions
+          print("versions agree:", versions)
+          PY
+      - name: npx launcher smoke test
+        run: node bin/kicad-agent-mcp.js list-tools > /dev/null
+      - name: npm tarball has no bytecode
+        run: |
+          npm pack --dry-run 2>&1 | tee /tmp/pack.txt
+          ! grep -q "__pycache__\|\.pyc" /tmp/pack.txt

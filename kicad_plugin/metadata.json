@@ -1,0 +1,19 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v1",
+  "name": "KiCad Agent (MCP)",
+  "description": "AI-agent MCP server for KiCad: end-to-end schematic/PCB design, review, ERC/DRC, BOM and manufacturing export from Claude Code, Codex, Cursor and other MCP clients.",
+  "description_full": "kicad-agent-mcp exposes 143 tools across 11 toolsets (core, project, generate, schematic, pcb, autorouter, ipc, library, analysis, export, cad3d) plus a bundle of 13 agent skills. A headless S-expression engine authors and reviews .kicad_sch/.kicad_pcb files without KiCad running; kicad-cli is bridged for ERC, DRC, Gerber, drill, position, STEP and PDF/SVG export when installed. Structured spec-to-board generation, fail-closed design review with stable rule IDs, atomic writes with backups, optional KICAD_MCP_ROOT sandbox.",
+  "identifier": "com.github.kicad-agent.kicad-agent-mcp",
+  "type": "plugin",
+  "author": {"name": "kicad-agent contributors"},
+  "license": "MIT",
+  "resources": {"homepage": "https://github.com/"},
+  "versions": [
+    {
+      "version": "2.8.0",
+      "status": "development",
+      "kicad_version": "8.0",
+      "runtime": "python"
+    }
+  ]
+}

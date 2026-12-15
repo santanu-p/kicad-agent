@@ -1,0 +1,6 @@
+# Maintainer: santanu-p
+* @santanu-p
+/.github/ @santanu-p
+/src/kicad_agent_mcp/server.py @santanu-p
+/src/kicad_agent_mcp/kicad_files.py @santanu-p
+/SECURITY.md @santanu-p

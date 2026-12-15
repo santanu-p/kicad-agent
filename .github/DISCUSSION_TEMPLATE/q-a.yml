@@ -1,0 +1,10 @@
+title: "[Q&A] "
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to design/do, what did you try, and what happened? Include doctor output if tools misbehave.
+    validations:
+      required: true

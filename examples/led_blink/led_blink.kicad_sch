@@ -1,0 +1,629 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "064e4702-c04e-4bf5-903a-a3a470065246")
+	(paper "A4")
+	(lib_symbols
+		(symbol "MCU_Microchip_ATtiny:ATtiny85-20PU"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 7.62 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "ATtiny85-20PU"
+				(at 0 -7.62 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+				(at 0 0 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(embedded_fonts no)
+			(symbol "ATtiny85-20PU_0_1"
+				(rectangle (start -7.62 6.35) (end 7.62 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))
+			)
+			(symbol "ATtiny85-20PU_1_1"
+				(pin bidirectional line
+					(at -10.16 3.81 0)
+					(length 2.54)
+					(name "PB5/RESET"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "1"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 1.27 0)
+					(length 2.54)
+					(name "PB4"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "3"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -1.27 0)
+					(length 2.54)
+					(name "PB0"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "5"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -3.81 0)
+					(length 2.54)
+					(name "PB2"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "7"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 3.81 180)
+					(length 2.54)
+					(name "PB3"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "2"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+				(pin power_in line
+					(at 10.16 1.27 180)
+					(length 2.54)
+					(name "GND"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "4"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 -1.27 180)
+					(length 2.54)
+					(name "PB1"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "6"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+				(pin power_in line
+					(at 10.16 -3.81 180)
+					(length 2.54)
+					(name "VCC"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "8"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+			)
+		)
+		(symbol "Device:R"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 3.81 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "330"
+				(at 0 -3.81 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+				(at 0 0 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(embedded_fonts no)
+			(symbol "R_0_1"
+				(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "~"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "1"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "~"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "2"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+			)
+		)
+		(symbol "Device:LED"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 3.81 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "LED_RED"
+				(at 0 -3.81 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+				(at 0 0 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(embedded_fonts no)
+			(symbol "LED_0_1"
+				(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "K"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "1"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "A"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "2"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+			)
+		)
+		(symbol "Device:C"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 3.81 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "100n"
+				(at 0 -3.81 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+				(at 0 0 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(embedded_fonts no)
+			(symbol "C_0_1"
+				(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "~"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "1"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "~"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "2"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+			)
+		)
+		(symbol "Connector:Conn_01x02"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 3.81 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "PWR_IN"
+				(at 0 -3.81 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" "TerminalBlock:TerminalBlock_bornier-2_P5.08mm"
+				(at 0 0 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(embedded_fonts no)
+			(symbol "Conn_01x02_0_1"
+				(rectangle (start -5.08 2.54) (end 5.08 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))
+			)
+			(symbol "Conn_01x02_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VIN"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "1"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "GND"
+						(effects (font (size 1.27 1.27)))
+					)
+					(number "2"
+						(effects (font (size 1.27 1.27)))
+					)
+				)
+			)
+		)
+	)
+	(sheet_instances (path "/" (page "1")))
+	(embedded_fonts no)
+	(symbol
+		(lib_id "MCU_Microchip_ATtiny:ATtiny85-20PU")
+		(at 50.8 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b364e1be-d481-4caa-8fe5-089c24ab4735")
+		(property "Reference" "U1"
+			(at 50.8 45.72 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ATtiny85-20PU"
+			(at 50.8 55.88 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 50.8 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-2586-AVR-8-bit-Microcontroller-ATtiny25-ATtiny45-ATtiny85_Datasheet.pdf"
+			(at 50.8 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C130036"
+			(at 50.8 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "ATTINY85-20PU"
+			(at 50.8 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "3c5bdacf-10ea-42ec-a799-a6c059c7daa9"))
+		(pin "2" (uuid "62542df6-3647-45b4-aeb4-c3101c4a85e0"))
+		(pin "3" (uuid "f6df443c-cb81-4a03-8b08-363859e715ca"))
+		(pin "4" (uuid "458eefc0-d196-4df0-b399-895e430619d6"))
+		(pin "5" (uuid "55c3eadb-3c7a-46b2-9f7b-0618e4a1d392"))
+		(pin "6" (uuid "f4256561-2cdc-49e8-8427-87d83c0c31ef"))
+		(pin "7" (uuid "b481d993-765f-4256-a97e-fd7cfee03f30"))
+		(pin "8" (uuid "59a2f50f-dc87-4ecc-8ef4-4f47b79551d0"))
+		(instances
+			(project "led_blink" (path "/064e4702-c04e-4bf5-903a-a3a470065246" (reference "U1") (unit 1)))
+		)
+	)
+	(no_connect (at 40.64 46.99) (uuid "0ba70c05-2728-4d9a-a106-97e5e3cfbeeb"))
+	(no_connect (at 60.96 46.99) (uuid "b324f939-6dcd-47fc-b3c1-33ddd8cefbe1"))
+	(no_connect (at 40.64 49.53) (uuid "eb254252-eba9-44a6-bf36-f08b3c2fb92b"))
+	(wire
+		(pts (xy 60.96 49.53) (xy 66.04 49.53))
+		(stroke (width 0) (type default))
+		(uuid "74b0f141-02f4-4551-ab94-9cb338bc074c")
+	)
+	(label "GND"
+		(at 66.04 49.53 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "36c04a43-c90f-4d5e-a0ce-4e2666eaed2c")
+	)
+	(wire
+		(pts (xy 40.64 52.07) (xy 35.56 52.07))
+		(stroke (width 0) (type default))
+		(uuid "b5b8816c-e642-4b9c-9907-561a7a37965a")
+	)
+	(label "LED_DRIVE"
+		(at 35.56 52.07 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "c9ea8932-d74e-472e-8a7f-8c0123e0704d")
+	)
+	(no_connect (at 60.96 52.07) (uuid "1d7f991d-9ee5-4f2b-ab86-b19590cadbf2"))
+	(no_connect (at 40.64 54.61) (uuid "b3b90fc2-d7c8-45a0-9927-6191be36c04c"))
+	(wire
+		(pts (xy 60.96 54.61) (xy 66.04 54.61))
+		(stroke (width 0) (type default))
+		(uuid "956b2213-49ce-4c1a-aa01-b7269af0f7ca")
+	)
+	(label "VCC"
+		(at 66.04 54.61 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "047461cd-341b-4970-bb4f-69e1252d5232")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 127 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "60558f05-768f-450c-be5b-5d56532dc478")
+		(property "Reference" "R1"
+			(at 127 45.72 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "330"
+			(at 127 55.88 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 127 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 127 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "RC0603FR-07330RL"
+			(at 127 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "827436ea-7f12-4826-be81-341991987369"))
+		(pin "2" (uuid "28362630-1cbf-4cef-bf64-424d4bbf7d3c"))
+		(instances
+			(project "led_blink" (path "/064e4702-c04e-4bf5-903a-a3a470065246" (reference "R1") (unit 1)))
+		)
+	)
+	(wire
+		(pts (xy 119.38 50.8) (xy 114.3 50.8))
+		(stroke (width 0) (type default))
+		(uuid "8da15e4e-4c29-48fc-a908-d0d73583c309")
+	)
+	(label "LED_DRIVE"
+		(at 114.3 50.8 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "5300dd80-1718-4208-8cac-4d7e9081929a")
+	)
+	(wire
+		(pts (xy 134.62 50.8) (xy 139.7 50.8))
+		(stroke (width 0) (type default))
+		(uuid "cb0b7d3d-5e25-4543-90a0-ab61fc7af534")
+	)
+	(label "LED_A"
+		(at 139.7 50.8 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "9823e346-e64d-4519-a8d6-a81af8cc7bf5")
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 203.2 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "44535fbf-8a26-43ff-9cc5-6aad4f49d120")
+		(property "Reference" "D1"
+			(at 203.2 45.72 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "LED_RED"
+			(at 203.2 55.88 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 203.2 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 203.2 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "LTST-C190KRKT"
+			(at 203.2 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "80190e86-4efe-4f67-a34b-fa3c2b1f4cff"))
+		(pin "2" (uuid "d559b3df-5a89-4f87-8d38-f50d88b5efee"))
+		(instances
+			(project "led_blink" (path "/064e4702-c04e-4bf5-903a-a3a470065246" (reference "D1") (unit 1)))
+		)
+	)
+	(wire
+		(pts (xy 195.58 50.8) (xy 190.5 50.8))
+		(stroke (width 0) (type default))
+		(uuid "48db03ed-ea0c-4778-965b-ebb1af5f1ebd")
+	)
+	(label "GND"
+		(at 190.5 50.8 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "8b55daae-b109-444c-a75e-4cb3d625b62a")
+	)
+	(wire
+		(pts (xy 210.82 50.8) (xy 215.9 50.8))
+		(stroke (width 0) (type default))
+		(uuid "4eee8329-9587-4b43-86fa-0fd3a97402bb")
+	)
+	(label "LED_A"
+		(at 215.9 50.8 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "06339785-46ad-4af3-8584-8370a14187ca")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 50.8 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df660d7d-cf1d-4046-b829-61b8cb7e9144")
+		(property "Reference" "C1"
+			(at 50.8 109.22 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "100n"
+			(at 50.8 119.38 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 50.8 114.3 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 50.8 114.3 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 50.8 114.3 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "b90a1258-9a11-4bbd-9eec-fd1912dd935b"))
+		(pin "2" (uuid "07949007-e6ec-4924-a5e5-7fdb032276db"))
+		(instances
+			(project "led_blink" (path "/064e4702-c04e-4bf5-903a-a3a470065246" (reference "C1") (unit 1)))
+		)
+	)
+	(wire
+		(pts (xy 43.18 114.3) (xy 38.1 114.3))
+		(stroke (width 0) (type default))
+		(uuid "d2991bce-bc47-45f1-9690-dfce4a96b5ec")
+	)
+	(label "VCC"
+		(at 38.1 114.3 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "d8147052-a7af-4233-9d29-45d67f2e197c")
+	)
+	(wire
+		(pts (xy 58.42 114.3) (xy 63.5 114.3))
+		(stroke (width 0) (type default))
+		(uuid "98983610-377d-4f77-88d1-22db268a10ca")
+	)
+	(label "GND"
+		(at 63.5 114.3 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "8f64d5fc-e3ee-47d2-91b2-ece6a74759be")
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02")
+		(at 127 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "030f9b3f-98f7-4d16-98d3-1a1b02f9478d")
+		(property "Reference" "J1"
+			(at 127 109.22 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PWR_IN"
+			(at 127 119.38 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TerminalBlock:TerminalBlock_bornier-2_P5.08mm"
+			(at 127 114.3 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" "~"
+			(at 127 114.3 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "c174dc2e-0fe0-4b43-8869-2843e5971ab9"))
+		(pin "2" (uuid "2ea1fca0-0101-4f50-b12a-0f1d77fb756e"))
+		(instances
+			(project "led_blink" (path "/064e4702-c04e-4bf5-903a-a3a470065246" (reference "J1") (unit 1)))
+		)
+	)
+	(wire
+		(pts (xy 119.38 114.3) (xy 114.3 114.3))
+		(stroke (width 0) (type default))
+		(uuid "e0a1c1b0-4aaa-4a9b-adb3-0abab04724ac")
+	)
+	(label "VCC"
+		(at 114.3 114.3 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "1acd0568-11ed-49d1-b549-44035834ea00")
+	)
+	(wire
+		(pts (xy 134.62 114.3) (xy 139.7 114.3))
+		(stroke (width 0) (type default))
+		(uuid "3f2236e8-646a-4048-98a3-cc9b93349189")
+	)
+	(label "GND"
+		(at 139.7 114.3 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "8216fc44-6664-4d4a-ac2e-534c9dd7c67e")
+	)
+	(text "ATtiny85 LED blinker"
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(effects (font (size 2.54 2.54)) (justify left bottom))
+		(uuid "82b21a89-b4ea-4fe3-8abd-94b0b7068f75")
+	)
+)

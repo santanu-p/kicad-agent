@@ -1,0 +1,44 @@
+name: Release
+
+# Tag a version (git tag v2.7.0 && git push --tags) and this builds
+# the release zip + npm tarball and attaches them to a GitHub Release.
+# No npm/PyPI publish: npx runs from GitHub (npx -y github:santanu-p/kicad-agent).
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Run test suite
+        run: PYTHONPATH=src python -m unittest discover -s tests
+      - name: Verify tag matches package version
+        run: |
+          VERSION=$(python3 -c "import re,pathlib;print(re.search(r'VERSION = \"([^\"]+)\"',pathlib.Path('src/kicad_agent_mcp/tools.py').read_text()).group(1))")
+          test "v$VERSION" = "${GITHUB_REF_NAME}" || { echo "tag ${GITHUB_REF_NAME} != version $VERSION"; exit 1; }
+      - name: Build release zip + tarball
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          find . -name __pycache__ -type d -exec rm -rf {} + 2>/dev/null || true
+          mkdir -p dist
+          zip -qr "dist/kicad-agent-v${VERSION}.zip" . \
+            -x '.git/*' 'dist/*' 'build/*' 'node_modules/*' '*.egg-info/*' '.env*' '*/__pycache__/*' '*.bak' '*.tgz' '.DS_Store'
+          npm pack --pack-destination dist
+          cd dist && sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
+          generate_release_notes: true

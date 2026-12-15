@@ -1,0 +1,112 @@
+(pcb led_blink.kicad_pcb
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "kicad-agent-mcp")
+    (host_version "0.2.0")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu (type signal) (property (index 0)))
+    (layer B.Cu (type signal) (property (index 1)))
+    (boundary (path pcb 0 100000 -100000 150000 -100000 150000 -140000 100000 -140000 100000 -100000))
+    (plane GND (polygon B.Cu 0 100500 -100500 149500 -100500 149500 -139500 100500 -139500))
+    (via "Via[0-1]_800:400_um")
+    (rule (width 250) (clearance 200) (clearance 200 (type default_smd)) (clearance 50 (type smd_smd)))
+  )
+  (placement
+    (component "Package_DIP:DIP-8_W7.62mm#U1"
+      (place U1 113670 -114000 front 0 (PN "ATtiny85-20PU"))
+    )
+    (component "Resistor_SMD:R_0603_1608Metric#R1"
+      (place R1 125000 -114000 front 0 (PN 330))
+    )
+    (component "LED_SMD:LED_0603_1608Metric#D1"
+      (place D1 136330 -114000 front 0 (PN LED_RED))
+    )
+    (component "Capacitor_SMD:C_0603_1608Metric#C1"
+      (place C1 113670 -126000 front 0 (PN 100n))
+    )
+    (component "TerminalBlock:TerminalBlock_bornier-2_P5.08mm#J1"
+      (place J1 125000 -126000 front 0 (PN PWR_IN))
+    )
+    (component "MountingHole:MountingHole#H1"
+      (place H1 104000 -104000 front 0 (PN MountingHole))
+    )
+    (component "MountingHole:MountingHole#H2"
+      (place H2 146000 -104000 front 0 (PN MountingHole))
+    )
+    (component "MountingHole:MountingHole#H3"
+      (place H3 104000 -136000 front 0 (PN MountingHole))
+    )
+    (component "MountingHole:MountingHole#H4"
+      (place H4 146000 -136000 front 0 (PN MountingHole))
+    )
+  )
+  (library
+    (image "Package_DIP:DIP-8_W7.62mm#U1"
+      (outline (path signal 100 -4310 -4310 4310 -4310 4310 4310 -4310 4310 -4310 -4310))
+      (pin RoundPad_1600_um 1 -3810 3810)
+      (pin RoundPad_1600_um 2 -1270 3810)
+      (pin RoundPad_1600_um 3 1270 3810)
+      (pin RoundPad_1600_um 4 3810 3810)
+      (pin RoundPad_1600_um 5 -3810 -3810)
+      (pin RoundPad_1600_um 6 -1270 -3810)
+      (pin RoundPad_1600_um 7 1270 -3810)
+      (pin RoundPad_1600_um 8 3810 -3810)
+    )
+    (image "Resistor_SMD:R_0603_1608Metric#R1"
+      (outline (path signal 100 -1770 -500 1770 -500 1770 500 -1770 500 -1770 -500))
+      (pin RectPad_1000x1400_F_Cu 1 -1270 0)
+      (pin RectPad_1000x1400_F_Cu 2 1270 0)
+    )
+    (image "LED_SMD:LED_0603_1608Metric#D1"
+      (outline (path signal 100 -1770 -500 1770 -500 1770 500 -1770 500 -1770 -500))
+      (pin RectPad_1000x1400_F_Cu 1 -1270 0)
+      (pin RectPad_1000x1400_F_Cu 2 1270 0)
+    )
+    (image "Capacitor_SMD:C_0603_1608Metric#C1"
+      (outline (path signal 100 -1770 -500 1770 -500 1770 500 -1770 500 -1770 -500))
+      (pin RectPad_1000x1400_F_Cu 1 -1270 0)
+      (pin RectPad_1000x1400_F_Cu 2 1270 0)
+    )
+    (image "TerminalBlock:TerminalBlock_bornier-2_P5.08mm#J1"
+      (outline (path signal 100 -1770 -500 1770 -500 1770 500 -1770 500 -1770 -500))
+      (pin RoundPad_1600_um 1 -1270 0)
+      (pin RoundPad_1600_um 2 1270 0)
+    )
+    (image "MountingHole:MountingHole#H1"
+      (outline (path signal 100 -500 -500 500 -500 500 500 -500 500 -500 -500))
+      (pin RoundPad_3200_um NP1 0 0)
+    )
+    (image "MountingHole:MountingHole#H2"
+      (outline (path signal 100 -500 -500 500 -500 500 500 -500 500 -500 -500))
+      (pin RoundPad_3200_um NP1 0 0)
+    )
+    (image "MountingHole:MountingHole#H3"
+      (outline (path signal 100 -500 -500 500 -500 500 500 -500 500 -500 -500))
+      (pin RoundPad_3200_um NP1 0 0)
+    )
+    (image "MountingHole:MountingHole#H4"
+      (outline (path signal 100 -500 -500 500 -500 500 500 -500 500 -500 -500))
+      (pin RoundPad_3200_um NP1 0 0)
+    )
+    (padstack RoundPad_1600_um (shape (circle F.Cu 1600)) (shape (circle B.Cu 1600)) (attach off))
+    (padstack RectPad_1000x1400_F_Cu (shape (rect F.Cu -500 -700 500 700)) (attach off))
+    (padstack RoundPad_3200_um (shape (circle F.Cu 3200)) (shape (circle B.Cu 3200)) (attach off))
+    (padstack "Via[0-1]_800:400_um" (shape (circle F.Cu 800)) (shape (circle B.Cu 800)) (attach off))
+  )
+  (network
+    (net LED_A (pins R1-2 D1-2))
+    (net LED_DRIVE (pins U1-5 R1-1))
+    (net VCC (pins U1-8 C1-1 J1-1))
+    (class kicad_default LED_A LED_DRIVE VCC
+      (circuit (use_via "Via[0-1]_800:400_um"))
+      (rule (width 250) (clearance 200))
+    )
+  )
+  (wiring
+
+  )
+)

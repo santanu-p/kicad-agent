@@ -1,0 +1,33 @@
+{
+  "name": "kicad-agent",
+  "version": "2.8.0",
+  "description": "End-to-end KiCad MCP server (143 tools) + 13 skills + 2 agents for AI PCB design: spec-to-board generation, schematic/PCB editing, design review, ERC/DRC, BOM, manufacturing export. Headless file engine + kicad-cli bridge, zero dependencies.",
+  "author": {
+    "name": "kicad-agent contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "kicad",
+    "pcb",
+    "eda",
+    "mcp",
+    "schematic",
+    "electronics",
+    "hardware"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "KiCad Agent",
+    "shortDescription": "AI PCB design: KiCad MCP server, simulation, autorouting, 3D enclosures",
+    "longDescription": "End-to-end KiCad MCP server (143 tools, 11 toolsets) plus 13 skills and 2 agents for AI PCB design. Spec-to-board generation, schematic and PCB editing, design review, ERC/DRC, Freerouting autorouting, built-in SPICE simulation with Monte Carlo/worst-case/thermal analysis, BOM and manufacturing export, and 3D enclosure design (STL/STEP/OpenSCAD/FreeCAD/SolidCraft/Blender). Headless file engine with a kicad-cli bridge; zero Python dependencies.",
+    "developerName": "kicad-agent contributors",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kicad-agent-mcp"
+version = "2.8.0"
+description = "End-to-end KiCad MCP server + skills bundle for AI agents (zero dependencies)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = ["kicad", "pcb", "eda", "mcp", "ai-agent", "schematic"]
+
+[project.optional-dependencies]
+ipc = ["kicad-python>=0.5"]  # KiCad IPC live editing (kipy); core stays zero-dependency
+
+[project.scripts]
+kicad-agent-mcp = "kicad_agent_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

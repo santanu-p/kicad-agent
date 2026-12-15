@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & discussion
+    url: https://github.com/santanu-p/kicad-agent/discussions
+    about: Usage questions, design help, show-and-tell.
+  - name: Security report
+    url: https://github.com/santanu-p/kicad-agent/security/advisories/new
+    about: Report vulnerabilities privately — never in a public issue.

@@ -1,0 +1,120 @@
+(session "led_blink"
+  (base_design "led_blink")
+  (placement
+    (resolution um 10)
+    (component "Package_DIP:DIP-8_W7.62mm#U1"
+      (place U1 1136700 -1140000 front 0)
+    )
+    (component "Resistor_SMD:R_0603_1608Metric#R1"
+      (place R1 1250000 -1140000 front 0)
+    )
+    (component "LED_SMD:LED_0603_1608Metric#D1"
+      (place D1 1363300 -1140000 front 0)
+    )
+    (component "Capacitor_SMD:C_0603_1608Metric#C1"
+      (place C1 1136700 -1260000 front 0)
+    )
+    (component "TerminalBlock:TerminalBlock_bornier-2_P5.08mm#J1"
+      (place J1 1250000 -1260000 front 0)
+    )
+    (component MountingHole:MountingHole#H1
+      (place H1 1040000 -1040000 front 0)
+    )
+    (component MountingHole:MountingHole#H2
+      (place H2 1460000 -1040000 front 0)
+    )
+    (component MountingHole:MountingHole#H3
+      (place H3 1040000 -1360000 front 0)
+    )
+    (component MountingHole:MountingHole#H4
+      (place H4 1460000 -1360000 front 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "kicad-agent-mcp")
+      (host_version "0.2.0")
+    )
+    (library_out 
+      (padstack "Via[0-1]_800:400_um"
+        (shape
+          (circle F.Cu 8000 0 0)
+        )
+        (shape
+          (circle B.Cu 8000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+      (net "LED_A"
+        (wire
+          (path F.Cu 2500
+            1376000 -1140000
+            1367733 -1140000
+          )
+        )
+        (wire
+          (path F.Cu 2500
+            1270967 -1140000
+            1281235 -1129732
+            1357465 -1129732
+            1367733 -1140000
+          )
+        )
+        (wire
+          (path F.Cu 2500
+            1262700 -1140000
+            1270967 -1140000
+          )
+        )
+      )
+      (net "LED_DRIVE"
+        (wire
+          (path F.Cu 2500
+            1098600 -1178100
+            1136700 -1140000
+            1229033 -1140000
+          )
+        )
+        (wire
+          (path F.Cu 2500
+            1237300 -1140000
+            1229033 -1140000
+          )
+        )
+      )
+      (net VCC
+        (wire
+          (path F.Cu 2500
+            1174800 -1260000
+            1164532 -1270268
+            1142535 -1270268
+            1132267 -1260000
+          )
+        )
+        (wire
+          (path F.Cu 2500
+            1174800 -1178100
+            1174800 -1260000
+          )
+        )
+        (wire
+          (path F.Cu 2500
+            1237300 -1260000
+            1174800 -1260000
+          )
+        )
+        (wire
+          (path F.Cu 2500
+            1124000 -1260000
+            1132267 -1260000
+          )
+        )
+      )
+    )
+  )
+)

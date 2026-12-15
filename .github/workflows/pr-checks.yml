@@ -1,0 +1,33 @@
+name: PR checks
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: No secrets or personal paths in diff
+        run: |
+          DIFF=$(git diff origin/${{ github.base_ref }}...HEAD)
+          if echo "$DIFF" | grep -E '^\+' | grep -qE '/home/[a-z]+/|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{36}|-----BEGIN [A-Z ]*PRIVATE KEY'; then
+            echo "::error::diff contains a personal path or possible secret"
+            exit 1
+          fi
+      - name: CHANGELOG updated for code changes
+        run: |
+          CHANGED=$(git diff --name-only origin/${{ github.base_ref }}...HEAD)
+          if echo "$CHANGED" | grep -qE '^src/' && ! echo "$CHANGED" | grep -q '^CHANGELOG.md$'; then
+            echo "::warning::src/ changed without a CHANGELOG.md entry"
+          fi
+      - name: Tool count / docs sync
+        run: |
+          python3 scripts/gen_tools_doc.py
+          git diff --exit-code docs/TOOLS.md

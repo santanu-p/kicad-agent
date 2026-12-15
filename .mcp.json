@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "kicad-agent": {
+      "command": "python3",
+      "args": ["-m", "kicad_agent_mcp", "serve"],
+      "env": {
+        "PYTHONPATH": "${CLAUDE_PLUGIN_ROOT}/src",
+        "KICAD_MCP_ROOT": ""
+      }
+    }
+  }
+}

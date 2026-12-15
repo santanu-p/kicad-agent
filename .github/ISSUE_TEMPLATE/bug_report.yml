@@ -1,0 +1,30 @@
+name: Bug report
+description: Something broke or returned a wrong result
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Exact tool call / command, expected vs actual result.
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: doctor output
+      description: Run `kicad-agent-mcp call doctor` (or PYTHONPATH=src python3 -m kicad_agent_mcp call doctor) and paste the result. It contains no design data.
+      render: json
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: kicad-agent version + install route (zip / clone / npx github / pip)
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Smallest spec/project that triggers it. Do not attach private designs — a synthetic spec is ideal.

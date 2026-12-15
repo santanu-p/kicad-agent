@@ -1,0 +1,46 @@
+{
+  "name": "kicad-agent-mcp",
+  "version": "2.8.0",
+  "description": "End-to-end KiCad MCP server (143 tools) + 13 skills for AI PCB design: spec-to-board generation, schematic/PCB editing, design review, ERC/DRC, SPICE simulation, autorouting, BOM/manufacturing export, 3D enclosures. Zero Python dependencies (Python 3.10+ required).",
+  "license": "MIT",
+  "author": {
+    "name": "kicad-agent contributors"
+  },
+  "keywords": [
+    "kicad",
+    "pcb",
+    "eda",
+    "mcp",
+    "schematic",
+    "electronics",
+    "ai-agent"
+  ],
+  "bin": {
+    "kicad-agent-mcp": "bin/kicad-agent-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "agents/",
+    "examples/",
+    "docs/",
+    "scripts/",
+    "kicad_plugin/",
+    ".claude-plugin/",
+    ".codex-plugin/",
+    ".mcp.json",
+    "plugin.json",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "!**/__pycache__/**",
+    "!**/*.pyc",
+    "!**/*.bak"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {}
+}
